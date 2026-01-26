@@ -672,7 +672,6 @@ const DELETE_COUNTDOWN_DAYS = 30; // Modify this value
 | Safari | 14+ | ✅ Full Support |
 | Edge | 90+ | ✅ Full Support |
 | Opera | 76+ | ✅ Full Support |
-| IE 11 | All | ❌ Not Supported |
 
 ### Why IE Not Supported?
 - No ES6+ support (arrow functions, template literals, destructuring)
@@ -704,23 +703,6 @@ const DELETE_COUNTDOWN_DAYS = 30; // Modify this value
 
 ---
 
-## 📋 Checklist for Submission
-
-- ✅ Fully functional DOM-based web application
-- ✅ Built with Vanilla JavaScript (no frameworks)
-- ✅ Heavy DOM manipulation throughout
-- ✅ Comprehensive event handling
-- ✅ Application-level state management
-- ✅ Client-side data persistence (LocalStorage)
-- ✅ Responsive design implementation
-- ✅ Real-world problem solving (task management)
-- ✅ Edge case handling (validation, confirmations)
-- ✅ Well-structured, commented code
-- ✅ Professional README documentation
-- ✅ Ready for demo video submission
-
----
-
 ## 👤 Project Information
 
 **Project Name**: Nexus Task Manager  
@@ -729,45 +711,6 @@ const DELETE_COUNTDOWN_DAYS = 30; // Modify this value
 **Framework**: Vanilla JavaScript (No External Frameworks)  
 **Version**: 1.0.0  
 **Last Updated**: January 2026
-
----
-
-## 📝 Notes for Evaluators
-
-### Code Quality Highlights
-1. **Modular Functions**: Each function has single responsibility
-2. **Naming Conventions**: Clear, descriptive variable and function names
-3. **Comments**: Strategic comments explaining complex logic
-4. **Error Handling**: Validation and error messages for user actions
-5. **Performance**: Efficient DOM manipulation, event delegation
-
-### DOM Mastery Demonstrated
-- Advanced DOM traversal with `closest()`, `querySelector()`, `querySelectorAll()`
-- Event delegation for dynamic elements
-- Conditional rendering based on state
-- State-driven DOM updates
-- Class-based styling management
-- Modal and overlay management
-- Real-time DOM updates with user feedback
-
-### Real-World Application Features
-- Complete CRUD operations (Create, Read, Update, Delete)
-- Data persistence across sessions
-- Soft delete with recovery mechanism
-- Real-time statistics and analytics
-- Search and filter functionality
-- User feedback system (notifications)
-- Responsive, production-ready UI
-
----
-
-## 📞 Support
-
-For issues or questions:
-1. Check the **Troubleshooting** section
-2. Review browser console for errors (F12)
-3. Verify LocalStorage is enabled
-4. Try clearing browser cache and reload
 
 ---
 
